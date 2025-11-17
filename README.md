@@ -1,16 +1,34 @@
-# wheather_app
+ 🌦️ Weather App
 
-A new Flutter project.
+A simple and clean weather application built using **Flutter** that provides real-time weather updates using an API.  
+The app shows the current temperature, weather description, location-based weather, and a 7-day weekly forecast.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+ 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📍 **Real-time Weather Data** (Using API)
+- 🌍 **Geolocation Support** (Automatically detects user location)
+- ⭐ **Favorite Cities** (Save & view your favorite locations)
+- 📅 **7-Day Weekly Forecast**
+- 🎨 **Modern UI + Smooth Animations**
+- 📦 **Modular Code Structure**
+- 🔗 **API Integrated using OneCall API**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ 🛠️ Technologies Used
+
+- **Flutter**
+- **Dart**
+- **HTTP Client / API Integration**
+- **Geolocator**
+- **Provider / State Management**
+- **OpenWeather / OneCall API**
+
+---
+
+
+
+
+
